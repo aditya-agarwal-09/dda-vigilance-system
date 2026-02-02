@@ -1,0 +1,24 @@
+# PHP
+complaints.txt
+*.log
+
+# Database
+*.db
+*.sql
+
+# Configuration (contains passwords)
+config.php
+db_config.php
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+test_*.php
+test_*.html
